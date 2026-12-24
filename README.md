@@ -11,7 +11,9 @@ Adres: https://alpkiraym.github.io/muhtar_lil_fetva/
 
 ## Dosyalar
 
-- `index.html` — program (tek dosya; stil, veri ve kod içinde).
+- `index.html` — program (stil, kod ve kitap listesi). Elle düzeltilmez; `python3 kaynak/derle.py` ile üretilir.
+- `kaynak/sablon.html` — görünüm ve kod; `kaynak/sira.txt` — kitapların sırası.
+- `veri/<kitap>.json` — kitapların metni, tercümesi, şerhi ve testleri. Kitap açılınca yüklenir; içerik düzeltmesi burada yapılır, sonra derlenir.
 - `onizleme.html` — `index.html`'in aynısı.
 - `ek-tercumeler.html`, `karsilastirma.html` — çalışma listeleri (programdan bağlantı verilmez).
 - `og.png`, `icon-*.png`, `apple-touch-icon.png`, `favicon-32.png`, `site.webmanifest` — link görüntüsü ve ana ekran simgeleri.
